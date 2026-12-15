@@ -13,7 +13,7 @@ pack the host window still runs, just without the theme and mascot.
 ## Install
 
 ```bash
-pip install git+https://github.com/jiangjieshi-cnm/help.git
+pip install git+https://github.com/Jeel0seshot/help.git
 ```
 
 ## Use
