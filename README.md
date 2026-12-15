@@ -6,6 +6,10 @@ style sheet plus a corner "state mascot" widget that reacts to user activity.
 - Theme: `qr_ui_pack.load_stylesheet()` returns the bundled QSS text.
 - Mascot: `qr_ui_pack.StatusMascot` drives a `QLabel` through four states.
 
+This pack is optional: a host application that lists it in `requirements.txt`
+downloads it once into local files and loads them at run time; without the
+pack the host window still runs, just without the theme and mascot.
+
 ## Install
 
 ```bash
