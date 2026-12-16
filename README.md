@@ -1,7 +1,14 @@
 # qr-ui-pack
 
-A small, open-source beautification pack for PyQt5 desktop apps: a paper-white
-style sheet plus a corner "state mascot" widget that reacts to user activity.
+A small, open-source beautification pack for PyQt5 desktop apps (v0.2.0): a
+Morandi-style dark style sheet plus a corner "state mascot" widget that reacts
+to user activity.
+
+The theme uses a neutral near-black/grey skeleton with a warm camel accent for
+section headings and primary actions, a cool mist-blue for focus rings and
+selection, and low-saturation grey-green / grey-rose / warm-sand states. Base
+text is 13 px with 14 px section titles; the QR preview card keeps a warm
+paper-white stage so the code stays high-contrast for phone scanning.
 
 - Theme: `qr_ui_pack.load_stylesheet()` returns the bundled QSS text.
 - Mascot: `qr_ui_pack.StatusMascot` drives a `QLabel` through four states.

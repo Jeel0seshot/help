@@ -1,4 +1,4 @@
-"""Load the bundled paper-theme Qt style sheet."""
+"""Load the bundled Morandi-theme Qt style sheet."""
 
 from __future__ import annotations
 
